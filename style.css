@@ -1,0 +1,94 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size:1rem;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+
+.navbar {
+    min-height: 15vh; 
+    background-color: rgb(0, 0, 79);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: flex-start; 
+    padding: 15px 30px; 
+    gap: 8px;
+}
+
+.navbar h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.navbar p {
+    font-size: 1.5rem;
+    margin: 0; 
+}
+
+.form-label{
+    font-size: 1rem;
+}
+.head-section{
+    font-weight: 600;
+}
+.key-result{
+    background-color: rgb(88, 212, 88);
+    border-left: 14px solid rgb(0, 176, 0);
+    border-top-left-radius:20px ;
+    border-bottom-left-radius:20px ;
+    padding-left: 15px;
+}
+.key-result p{
+    font-weight: 900;
+}
+.key-result h6{
+    font-weight: 600;
+}
+.key-result2 h6{
+    font-weight: 600;
+}
+
+.slry h6{
+    font-weight: 600;
+}
+
+.ded h6{
+    font-weight: 600;
+}
+.errorMessage{
+    background-color: rgb(225, 147, 147);
+    border-left: 14px solid rgb(228, 47, 44);
+    border-top-left-radius:20px ;
+    border-bottom-left-radius:20px ;
+    padding-left: 15px;
+}
+@media (max-width: 768px) {
+    .navbar h1{
+        font-size: 2rem;
+    }
+    .navbar p{
+        font-size: 0.8rem;
+    }
+}
+.btn{
+    cursor: pointer;
+}
+.btn:hover{
+    background-color:black ;
+    color: white;
+}
+.result{
+    background-color: rgb(163, 241, 163);
+}
+.slry-comp{
+    background-color: rgb(183, 226, 241);
+}
+.deduct{
+    background-color: rgb(211, 211, 211);
+}
+input:focus-visible {
+    outline: 2px solid #00004f;
+    outline-offset: 2px;
+}
